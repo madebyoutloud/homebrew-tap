@@ -3,9 +3,9 @@ require_relative "../lib/outloud_token"
 class Outloud < Formula
   desc "Project templates and AI coding agent setup, for developers"
   homepage "https://cli.outloud.dev"
-  url "https://cli.outloud.dev/cli/2.0.11.tgz",
+  url "https://cli.outloud.dev/cli/2.0.12.tgz",
       headers: ["Authorization: Bearer #{OutloudToken.read}"]
-  sha256 "e35f9a05b6c0d27b34afe04ccd948fecfb6444102d608a5587db8328da709798"
+  sha256 "994a89952a1e55c6f403a0e7967f65daa36738387d9738001818516a6dcedc80"
 
   livecheck do
     url "https://cli.outloud.dev/cli/latest.json"
